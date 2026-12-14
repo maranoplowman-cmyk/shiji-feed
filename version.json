@@ -1,0 +1,8 @@
+{
+ "app": "1.7",
+ "feed": "2026-12-15",
+ "updated": "2026-12-15T06:00:00+08:00",
+ "counts": {"policy": 5, "packs": 3, "items": 60},
+ "files": {"policy": "policy.json", "bank": "bank.json"},
+ "note": "客户端启动时读本文件比对 feed 日期。"
+}
