@@ -2,7 +2,7 @@
  "app": "1.8",
  "feed": "2026-12-15b",
  "updated": "2026-12-15T10:00:00+08:00",
- "counts": {"policy": 5, "packs": 5, "items": 90, "actions": 6},
- "files": {"policy": "policy.json", "bank": "bank-2026-12-15b.json", "bankAlt": "bank.json"},
- "note": "客户端启动时读本文件比对 feed；文件均附同名 .sig（ECDSA P-256 / SHA-256）。"
+ "counts": {"policy": 5, "packs": 3, "items": 60},
+ "files": {"policy": "policy.json", "bank": "bank.json"},
+ "note": "客户端以 policy.json 的签名为信任锚；文件均附同名 .sig（ECDSA P-256 / SHA-256）。"
 }
